@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BO7: Ashes of the Damned Guide</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #121212;
+            color: #e0e0e0;
+            margin: 0;
+            padding: 0;
+        }
+        nav {
+            position: sticky;
+            top: 0;
+            background-color: #1e1e1e;
+            padding: 10px 20px;
+            border-bottom: 2px solid #e63946;
+            z-index: 100;
+            overflow-x: auto;
+            white-space: nowrap;
+        }
+        nav a {
+            color: #f1faee;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 10px 15px;
+            display: inline-block;
+        }
+        nav a:hover {
+            background-color: #457b9d;
+            border-radius: 5px;
+        }
+        main {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: #1e1e1e;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+        }
+        section {
+            padding-top: 20px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #333;
+        }
+        section:last-child {
+            border-bottom: none;
+        }
+        h1, h2 {
+            color: #e63946;
+            border-bottom: 2px solid #e63946;
+            padding-bottom: 5px;
+        }
+        h3 {
+            color: #a8dadc;
+        }
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        li {
+            background-color: #2b2b2b;
+            margin-bottom: 12px;
+            padding: 15px;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+        }
+        input[type="checkbox"] {
+            margin-right: 15px;
+            min-width: 18px;
+            min-height: 18px;
+            accent-color: #e63946;
+        }
+        label {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+            width: 100%;
+        }
+        /* Strikethrough text when checkbox is checked */
+        input[type="checkbox"]:checked + span {
+            text-decoration: line-through;
+            color: #777;
+        }
+        blockquote {
+            border-left: 4px solid #fca311;
+            padding: 15px;
+            background: #2b2b2b;
+            margin: 15px 0;
+            font-style: italic;
+        }
+        .tip {
+            font-size: 0.9em;
+            color: #a8dadc;
+            display: block;
+            margin-top: 5px;
+        }
+        .warning {
+            color: #fca311;
+            font-weight: bold;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        th, td {
+            border: 1px solid #444;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #457b9d;
+            color: #f1faee;
+        }
+        pre {
+            background: #000;
+            padding: 15px;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+            color: #f1faee;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#setup">Setup</a>
+        <a href="#serum">Serum Parts</a>
+        <a href="#wonderweapon">Wonder Weapon</a>
+        <a href="#yuri">Yuri's Lab</a>
+        <a href="#keys">The 3 Keys</a>
+        <a href="#souls">Collecting Souls</a>
+        <a href="#prep">Boss Prep</a>
+        <a href="#bossfight">Boss Fight</a>
+    </nav>
+
+    <main>
+        <h1>Ashes of the Damned: No-Nonsense Guide</h1>
+        <p>Based on the guide by Mr. Ruffwaffles. Check off items as you complete them.</p>
+
+        <section id="setup">
+            <h2>Phase 0: Initial Setup (Rounds 1-8)</h2>
+            <ul>
+                <li>
+                    <label>
+                        <input type="checkbox">
+                        <span>Set up Gobblegums (Recommended: Shields Up, Near-Death/Phoenix Up, Armageddon).</span>
+                    </label>
+                </li>
+                <li>
+                    <label>
+                        <input type="checkbox">
+                        <span>Choose a long-range weapon loadout (NO shotguns).</span>
+                    </label>
+                </li>
+                <li>
+                    <label>
+                        <input type="checkbox">
+                        <span>Activate Power: Grab Ted's head, drive to Farm OR Blackwater Lake, activate generator.</span>
+                    </label>
+                </li>
+                <li>
+                    <label>
+                        <input type="checkbox">
+                        <span>Activate Power: Drive to Ashwood, activate generator.</span>
+                    </label>
+                </li>
+                <li>
+                    <label>
+                        <input type="checkbox">
+                        <span>Attach Pack-a-Punch to Tessie in Ashwood.</span>
+                    </label>
+                </li>
+                <li>
+                    <label>
+                        <input type="checkbox">
+                        <span>Activate Power: Drive to the generator you *didn't* do first (Farm/Blackwater).</span>
+                    </label>
+                </li>
+                <li>
+                    <label>
+                        <input type="checkbox">
+                        <span>Use Tessie to break down all walls between map areas.</span>
+                    </label>
+                </li>
+            </ul>
+            <blockquote>
+                At this point, the quest splits. You can work on **Serum Parts** and the **Wonder Weapon** at the same time. This guide lists them sequentially.
+            </blockquote>
+        </section>
+
+        <section id="serum">
+            <h2>Phase 1: Serum Parts (Concurrent)</h2>
+            
+            <h3>Part 1: Jar of Spores / Fungus</h3>
+            <ul>
+                <li><label><input type="checkbox"><span>Pick up the **Jar of Spores** from the Blackwater Lake cabin kitchen.</span></label></li>
+                <li><label><input type="checkbox"><span>Go to Vandor Farm and interact with the spore-covered horse on the road.</span></label></li>
+                <li><label><input type="checkbox"><span>Wait 3-4 full rounds.</span></label></li>
+                <li><label><input type="checkbox"><span>Return to the horse and collect the **Fungus**.</span></label></li>
+            </ul>
+
+            <h3>Part 2: Ravager Eyes</h3>
+            <ul>
+                <li><label><input type="checkbox"><span>During a Ravager round, activate a **Saw Trap** (Farm, Ashwood, or Blackwater).</span></label></li>
+                <li><label><input type="checkbox"><span>Let the trap kill several Ravagers until it drops the **Ravager Eyes**.</span></label></li>
+            </ul>
+
+            <h3>Part 3: Horde Hunk Chucks</h3>
+            <ul>
+                <li><label><input type="checkbox"><span>Kill zombies *inside* the 115 Diner until one drops a **Key**.</span></label></li>
+                <li><label><input type="checkbox"><span>Use the Key on the freezer in the Diner to get the **Abomination Meat Carcass**.</span></label></li>
+                <li><label><input type="checkbox"><span>Install the Carcass on the front of Tessie (in Ashwood garage).</span></label></li>
+                <li><label><input type="checkbox"><span>Drive Tessie through the fog zones and find a **ground-level purple plant**.</span></label></li>
+                <li><label><input type="checkbox"><span>Shoot the plant with Tessie's Abomination Beam (new ability).</span></label></li>
+                <li><label><input type="checkbox"><span>Pick up the **Horde Hunk Chucks**.</span></label></li>
+            </ul>
+
+            <h3>Part 4: Mysterious Limb</h3>
+            <ul>
+                <li><label><input type="checkbox"><span>Wait for Round 16 for a **Bear** to spawn (must be yellow-eyed, not blue-eyed Fog Zaer).</span></label></li>
+                <li><label><input type="checkbox"><span>Kill the Bear using Tessie's Abomination Beam. <span class="tip">Tip: Damage it with your gun first, then finish it with the beam.</span></span></label></li>
+                <li><label><input type="checkbox"><span>Pick up the **Mysterious Limb**.</span></label></li>
+            </ul>
+
+            <h3>Part 5: Human Remains (Bone)</h3>
+            <ul>
+                <li><label><input type="checkbox"><span>Go to the barn in Vandor Farm.</span></label></li>
+                <li><label><input type="checkbox"><span>Throw a **Tomahawk** at the hanging corpse foot. (Craftable in the barn).</span></label></li>
+                <li><label><input type="checkbox"><span>Throw a **Molotov** at the fallen foot. (Craftable in the barn).</span></label></li>
+                <li><label><input type="checkbox"><span>Pick up the resulting **Bone**.</span></label></li>
+            </ul>
+
+            <h3>Part 6: White Powder (Requires Wonder Weapon)</h3>
+            <ul>
+                <li><label><input type="checkbox"><span>Buy the **Wisp Tea** perk.</span></label></li>
+                <li><label><input type="checkbox"><span>Go to the bridge in Ashwood and activate your Wisp by killing zombies.</span></label></li>
+                <li><label><input type="checkbox"><span>Bring the Wisp into the room with the mirror; the mirror will activate.</span></label></li>
+                <li><label><input type="checkbox"><span class="warning">STOP: You must now build the Necrofluid Gauntlet (Wonder Weapon) to continue this part.</span></label></li>
+            </ul>
+        </section>
+
+        <section id="wonderweapon">
+            <h2>Phase 2: Free Necrofluid Gauntlet (Wonder Weapon)</h2>
+            
+            <h3>Step 1: Get Stabilizer Chip</h3>
+            <ul>
+                <li><label><input type="checkbox"><span>Around Round 8-12, go to Janus Plaza (Project Janus container).</span></label></li>
+                <li><label><input type="checkbox"><span>Kill the **Uberclaus** that spawns. <span class="tip">Tip: Use Pack-a-Punched guns, Cryofreeze, or Napalm Burst.</span></span></label></li>
+                <li><label><input type="checkbox"><span>Pick up the yellow **Stabilizer Chip**.</span></label></li>
+            </ul>
+
+            <h3>Step 2: Wake Up Klaus</h3>
+            <ul>
+                <li><label><input type="checkbox"><span>Go to the Ashwood Jail and install the chip in the terminal at Klaus's cage.</span></label></li>
+                <li><label><input type="checkbox"><span>Throw **4 Stun Grenades** in a row at Klaus.</span></label></li>
+                <li><label><input type="checkbox"><span>Klaus wakes up and becomes your tactical equipment.</span></label></li>
+            </ul>
+
+            <h3>Step 3: Get Canister</h3>
+            <ul>
+                <li><label><input type="checkbox"><span>Go to the Zarya Cosmodrome.</span></label></li>
+                <li><label><input type="checkbox"><span>Direct Klaus (L1/Q) to the broken wall panel. He will smash it.</span></label></li>
+                <li><label><input type="checkbox"><span>Interact with the panel to start a retina scan.</span></label></li>
+                <li><label><input type="checkbox"><span>Stand inside the red laser and defend against zombies until the scan completes.</span></label></li>
+                <li><label><input type="checkbox"><span>Pick up the **Canister** from the wall cupboard.</span></label></li>
+            </ul>
+
+            <h3>Step 4: Charge Canister</h3>
+            <ul>
+                <li><label><input type="checkbox"><span>Go to the **Ashwood** generator, place the Canister, and defend it. Pick it up.</span></label></li>
+                <li><label><input type="checkbox"><span>Go to the **Blackwater Lake** generator, place Canister, defend, and pick up. (Timer is active!)</span></label></li>
+                <li><label><input type="checkbox"><span>Go to the **Farm** generator, place Canister, defend, and pick up.</span></label></li>
+                <li><label><input type="checkbox"><span>Take the fully charged Canister to the **Farm Basement** and place it on the cube.</span></label></li>
+            </ul>
+
+            <h3>Step 5: Input Code</h3>
+            <ul>
+                <li><label><input type="checkbox"><span>Use the jump pad from Janus Towers *to* the Farm.</span></label></li>
+                <li><label><input type="checkbox"><span>While airborne, look at the barn roof and memorize the **3 red symbols**.</span></label></li>
+                <li><label><input type="checkbox"><span>Go back to the cube in the basement.</span></label></li>
+                <li><label><input type="checkbox"><span>Interact with the 3 non-eyeball sides of the cube to match the 3 symbols from the roof.</span></label></li>
+                <li><label><input type="checkbox"><span>Interact with the front (eyeball) side to submit the code.</span></label></li>
+            </ul>
+
+            <h3>Step 6: Gauntlet Lockdown</h3>
+            <ul>
+                <li><label><input type="checkbox"><span>Pick up the **Necrofluid Gauntlet** from the opened cube.</span></label></li>
+                <li><label><input type="checkbox"><span>A lockdown will begin, rooting you in place.</span></label></li>
+                <li><label><input type="checkbox"><span>Destroy all green blobs: shoot a barb (Fire), then recall it (Reload) to destroy them.</span></label></li>
+                <li><label><input type="checkbox"><span>Once all blobs are gone, the lockdown ends. You now have the Wonder Weapon.</span></label></li>
+            </ul>
+        </section>
+
+        <section id="yuri">
+            <h2>Phase 3: Yuri's Lab (Complete Serum)</h2>
+            
+            <h3>Step 1: Get Mirror Part</h3>
+            <ul>
+                <li><label><input type="checkbox"><span>Return to the activated mirror in Ashwood (from Phase 1, Part 6).</span></label></li>
+                <li><label><input type="checkbox"><span>Shoot the mirror with the Necrofluid Gauntlet's regular fire (R2/LMB).</span></label></li>
+                <li><label><input type="checkbox"><span>Pick up the part that drops (this completes the "White Powder" step).</span></label></li>
+            </ul>
+
+            <h3>Step 2: Mix the Serum</h3>
+            <ul>
+                <li><label><input type="checkbox"><span>Go to Yuri's Lab (Zarya Cosmodrome).</span></label></li>
+                <li><label><input type="checkbox"><span>Interact with the powder on the table. 3 lines of symbols will appear on the wall.</span></label></li>
+                <li><label><input type="checkbox"><span>Translate the 3 words using the Pig Pen cipher.</span></label></li>
+                
+                <img src="yuri.png" alt="Yuri's Lab Pig Pen Cipher Key" style="width:100%; border-radius: 5px; margin: 10px 0 15px 0;">
+
+                <li><label><input type="checkbox"><span>The words correspond to 5 items on the table: **Fungi, Limbs, Oculi, Conch, Talis**.</span></label></li>
+                <li><label><input type="checkbox"><span>Interact with the 3 correct items on the table *in the top-to-bottom order* from the wall.</span></label></li>
+                <li><label><input type="checkbox"><span>If successful (red smoke), interact with the center canister to **Add Blood**.</span></label></li>
+            </ul>
+
+            <h3>Step 3: Serum Lockdown</h3>
+            <blockquote>
+                <span class="warning">WARNING:</span> This is a very difficult lockdown in a small room. Your health will be set to low. Be prepared with Casimirs, Tier 3 Armor, and Instakill Gobblegums.
+            </blockquote>
+            <ul>
+                <li><label><input type="checkbox"><span>Start the lockdown (by adding blood).</span></label></li>
+                <li><label><input type="checkbox"><span>Kill zombies inside the room to fill the canister with souls.</span></label></li>
+                <li><label><input type="checkbox"><span>Survive until the lockdown is complete.</span></label></li>
+            </ul>
+        </section>
+
+        <section id="keys">
+            <h2>Phase 4: The Three Keys</h2>
+            <p>Use the Necrofluid Gauntlet to get the keys: shoot a barb (Fire), then explode it (ADS/L2) to suck the key to you.</p>
+
+            <h3>Key 1: Red Key (<span class="warning">Disables Health Regen</span>)</h3>
+            <ul>
+                <li><label><input type="checkbox"><span>Find the Red Key at one of 3 locations in the **Order Graveyard** (between Ashwood & Diner):</span>
+                    <span class="tip">1. High in the air in the T-Rex head.</span>
+                    <span class="tip">2. At ground level in the *other* dinosaur skull.</span>
+                    <span class="tip">3. Behind the Project Janus tank (near Diner side).</span>
+                </label></li>
+                <li><label><input type="checkbox"><span>Deliver the key to the device in Ashwood.</span></label></li>
+            </ul>
+
+            <h3>Key 2: Yellow Key (<span class="warning">Locks to Melee Only</span>)</h3>
+            <ul>
+                <li><label><input type="checkbox"><span>Find the Yellow Key at one of 3 locations in the **Fog Area** (between Ashwood & Cosmodrome):</span>
+                    <span class="tip">1. On top of the fallen radio tower.</span>
+                    <span class="tip">2. On top of the building just left of the Cosmodrome exit.</span>
+                    <span class="tip">3. High up on the rocks to the left of the Ashwood exit.</span>
+                </label></li>
+                <li><label><input type="checkbox"><span>Deliver the key to the device in Ashwood.</span></label></li>
+            </ul>
+
+            <h3>Key 3: Green Key (<span class="warning">Makes you very slow</span>)</h3>
+            <ul>
+                <li><label><input type="checkbox"><span>Find the Green Key at one of 3 locations in the **Ship Area** (between Ashwood & Farm):</span>
+                    <span class="tip">1. Inside the slightly open blue shipping container.</span>
+                    <span class="tip">2. In the window on top of the ship.</span>
+                    <span class="tip">3. Under the ship, to the left of two large silver barrels.</span>
+                </label></li>
+                <li><label><input type="checkbox"><span>Deliver the key to the device in Ashwood. (Use Tessie!)</span></label></li>
+            </ul>
+            <ul>
+                <li><label><input type="checkbox"><span>After all 3 keys are inserted, a cutscene plays.</span></label></li>
+            </ul>
+        </section>
+
+        <section id="souls">
+            <h2>Phase 5: Collecting the Souls</h2>
+            
+            <h3>Step 1: The Ethereal Clock</h3>
+            <ul>
+                <li><label><input type="checkbox"><span>Pick up the **Vundafa Upgrade** that spawns in Ashwood.</span></label></li>
+                <li><label><input type="checkbox"><span>Install the Vundafa on Tessie in the garage.</span></label></li>
+                <li><label><input type="checkbox"><span>Change to Tessie's Vundafa seat and shoot the **Ethereal Clock** floating above Ashwood.</span></label></li>
+            </ul>
+            <blockquote>
+                <strong>New Mechanic: Going Purple</strong><br>
+                1. Stand near the *stopped* clock, shoot a Gauntlet barb at one of its 3 faces.<br>
+                2. Explode the barb (ADS/L2) to turn yourself purple (timed buff).<br>
+                3. You get **3 purple charges per round** (one per clock face).<br>
+                4. To reset, advance the round and re-shoot the clock with Tessie's Vundafa.
+            </blockquote>
+
+            <h3>Step 2: Zarya Cosmodrome Souls</h3>
+            <ul>
+                <li><label><input type="checkbox"><span>Go purple, take jump pad to Cosmodrome, shoot a Gauntlet barb at one spinning antenna dish.</span></label></li>
+                <li><label><input type="checkbox"><span>Go purple again (use a *different* clock face), take jump pad, shoot the *second* antenna dish.</span></label></li>
+                <li><label><input type="checkbox"><span>Go to the Cosmodrome Control Room.</span></label></li>
+                <li><label><input type="checkbox"><span>Translate the Pig Pen cipher on the right monitors to get your word: **ROCKET, ENGINE, LAUNCH, or WEAPON**.</span></label></li>
+                
+                <img src="rocket.png" alt="Zarya Cosmodrome Pig Pen Cipher Key" style="width:100%; border-radius: 5px; margin: 10px 0 15px 0;">
+
+                <li><label><input type="checkbox"><span>Input the 6-digit code for your word on the 6 left monitors. (Shoot red dot when correct number shows).</span></label></li>
+            </ul>
+
+            <h3>Step 3: 115 Diner Souls</h3>
+            <ul>
+                <li><label><input type="checkbox"><span>Wait for a "lightning round" (lightning visible over the Diner).</span></label></li>
+                <li><label><input type="checkbox"><span>Stop the clock (Tessie), go purple (Gauntlet).</span></label></li>
+                <li><label><input type="checkbox"><span>Go to Diner and, while purple, shoot the clock *on the diner wall*. (Starts a 1-min timer).</span></label></li>
+                <li><label><input type="checkbox"><span>**Revive Cashier:** Melee the cash register. Lead the revived zombie to her colored lightning.</span></label></li>
+                <li><label><input type="checkbox"><span>**Revive Engineer:** Call Klaus at the Diner radio. Direct him to the car. Lead the revived zombie to his colored lightning.</span></label></li>
+                <li><label><input type="checkbox"><span>**Revive Trucker:** Shoot the shipping container with Tessie's Abomination Beam, then *ram* it with Tessie. Lead the revived zombie to his colored lightning.</span></label></li>
+            </ul>
+            <span class="tip">This step is difficult solo and can be done over multiple lightning rounds.</span>
+
+            <h3>Step 4: Vandorn Farm Souls</h3>
+            <ul>
+                <li><label><input type="checkbox"><span>Stop the clock (Tessie), go purple (Gauntlet).</span></label></li>
+                <li><label><input type="checkbox"><span>Go to Farmhouse, read the time on the wall clock (e.g., 9:00).</span></label></li>
+                <li><label><input type="checkbox"><span>Stand on the matching Roman Numeral on the floor (e.g., IX for 9).</span></label></li>
+                <li><label><input type="checkbox"><span>While purple, *stare* at the Dad at the head of the table until his eyes turn red.</span></label></li>
+                <li><label><input type="checkbox"><span>*After* eyes are red, shoot his head.</span></label></li>
+                <li><label><input type="checkbox"><span>Collect 4 Artifacts: 1. Upstairs bedroom, 2. Mystery Box room, 3. Barn, 4. Basement by tub.</span></label></li>
+                <li><label><input type="checkbox"><span>Place all 4 artifacts on the upstairs table.</span></label></li>
+                <li><label><input type="checkbox"><span>Interact with all 4 items to start a lockdown. **Defend the artifacts** from zombies.</span></label></li>
+                <li><label><input type="checkbox"><span>After success, go to Blackwater Lake dock and interact with the soul.</span></label></li>
+            </ul>
+
+            <h3>Step 5: Blackwater Lake Souls (Final)</h3>
+            <ul>
+                <li><label><input type="checkbox"><span>Stop the clock (Tessie), go purple (Gauntlet).</span></label></li>
+                <li><label><input type="checkbox"><span>Go to Blackwater Lodge and shoot the **projector** while purple.</span></label></li>
+                <li><label><input type="checkbox"><span>**Watch the screen.** It will show 4 locations in a specific order. MEMORIZE YOUR ORDER.</span></label></li>
+                <li><label><input type="checkbox"><span>Shoot the 4 film reels *in your specific order* with the Gauntlet.</span>
+                    <span class="tip"><b>Reel Locations:</b><br>
+                        - "Front": Upstairs in building near power switch.<br>
+                        - "Left": Inside the small hut.<br>
+                        - "Right": Inside small building, on ceiling rafters.<br>
+                        - "Back": On the back stairs.</span>
+                </label></li>
+                <li><label><input type="checkbox"><span>If correct, go upstairs in the lodge and interact with the large misty soul. A box opens.</span></label></li>
+                <li><label><input type="checkbox"><span>Call in Klaus at a station.</span></label></li>
+                <li><label><input type="checkbox"><span>Direct Klaus to the opened box. He will grab a glove and walk to the walkway.</span></label></li>
+                <li><label><input type="checkbox"><span class="warning">Interact with Klaus on the walkway to initiate the boss fight vote. This is the point of no return.</span></label></li>
+            </ul>
+        </section>
+
+        <section id="prep">
+            <h2>Phase 6: Final Boss Fight Prep</h2>
+            <blockquote>Make sure everyone is 100% ready before voting to proceed.</blockquote>
+            <ul>
+                <li><label><input type="checkbox"><span>All Perks (buy all 9, then do TED trials for Perma-Perks).</span></label></li>
+                <li><label><input type="checkbox"><span>Tier 3 Pack-a-Punch on all weapons.</span></label></li>
+                <li><label><input type="checkbox"><span>Gold Rarity on all weapons.</span></label></li>
+                <li><label><input type="checkbox"><span>Long-range weapons equipped (e.g., LMGs, ARs).</span></label></li>
+                <li><label><input type="checkbox"><span>Gobblegums (Shields Up, Near-Death, Phoenix Up, Armageddon).</span></label></li>
+                <li><label><input type="checkbox"><span>Full supply of Casimirs.</span></label></li>
+                <li><label><input type="checkbox"><span>(Optional) Gung-Ho augment from Stamina-Up.</span></label></li>
+            </ul>
+        </section>
+
+        <section id="bossfight">
+            <h2>Phase 7: Ashes of the Damned Boss Fight</h2>
+            
+            <h3>Step 1: Initiate Fight (Soul Collection)</h3>
+            <ul>
+                <li><label><input type="checkbox"><span>Vote to start. Souls scatter.</span></label></li>
+                <li><label><input type="checkbox"><span>Everyone get in Tessie (gunners on turrets).</span></label></li>
+                <li><label><input type="checkbox"><span>Drive through the fog zones and collect **3 souls per zone**. (Gunners shoot mines!)</span></label></li>
+                <li><label><input type="checkbox"><span>Path: Blackwater -> Janus (3 souls) -> Farm (3 souls) -> Ashwood/Ship (3 souls) -> *Back to* Blackwater (3 souls).</span></label></li>
+                <li><label><input type="checkbox"><span>Boss fight begins immediately.</span></label></li>
+            </ul>
+
+            <h3>Step 2: Phase 1 (100% - 80% HP)</h3>
+            <ul>
+                <li><label><input type="checkbox"><span>Dodge rockets (red circles). <span class="tip">Tip: Run tight circles; run *into* spots that just exploded.</span></span></label></li>
+                <li><label><input type="checkbox"><span>**On Foot:** Shoot the **unarmored head** (gray hit markers, NOT blue).</span></label></li>
+                <li><label><input type="checkbox"><span>**In Tessie:** Boost up the ramp to *bonk* the boss. Fire Abomination beam.</span></label></li>
+                <li><label><input type="checkbox"><span>If Tessie is thrown and broken, repair it for 150 salvage (10-second channel).</span></label></li>
+            </ul>
+
+            <h3>Step 3: Immunity Phase 1 (~80% HP)</h3>
+            <ul>
+                <li><label><input type="checkbox"><span>Boss goes immune. Purple beams appear.</span></label></li>
+                <li><label><input type="checkbox"><span>Drive Tessie through a purple beam to get a purple buff.</span></label></li>
+                <li><label><input type="checkbox"><span>While Tessie is purple, *boost* into the boss.</span></label></li>
+                <li><label><input type="checkbox"><span>Immunity breaks for ~10 seconds. Shoot the crit spot *underneath* the boss.</span></label></li>
+                <li><label><input type="checkbox"><span>Repeat this loop (purple beam -> boost -> damage) several times.</span></label></li>
+            </ul>
+
+            <h3>Step 4: Phase 2 (80% - 35% HP)</h3>
+            <ul>
+                <li><label><input type="checkbox"><span>Immunity ends. A **red crit head** appears. Focus fire on it.</span></label></li>
+                <li><label><input type="checkbox"><span>(Grab Max Ammo/Armor from corners of the room).</span></label></li>
+                <li><label><input type="checkbox"><span><span class="warning">NEW ATTACK:</span> Watch for boss's mouth glowing blue (Lightning Beam). **Hide behind a pillar** to survive.</span></label></li>
+                <li><label><input type="checkbox"><span>Bears will spawn. Kill them (Napalm Burst is good).</span></label></li>
+            </ul>
+
+            <h3>Step 5: Immunity Phase 2 (~35% HP)</h3>
+            <ul>
+                <li><label><input type="checkbox"><span>Repeat the Immunity Phase 1 steps (purple beam -> boost -> damage crit) until immunity breaks.</span></label></li>
+            </ul>
+
+            <h3>Step 6: Final Phase (35% - 0% HP)</h3>
+            <ul>
+                <li><label><input type="checkbox"><span>Same as Phase 2, but more hectic. Dodge, hide from beams, kill bears, damage boss.</span></label></li>
+            </ul>
+
+            <h3>Step 7: Final Immunity (~5% HP)</h3>
+            <ul>
+                <li><label><input type="checkbox"><span>One last immunity phase. Repeat the purple beam/boost loop until the boss is dead.</span></label></li>
+            </ul>
+            
+            <h3>Step 8: Complete</h3>
+            <ul>
+                <li><label><input type="checkbox"><span>Enjoy the final cutscene. Well done!</span></label></li>
+            </ul>
+        </section>
+
+    </main>
+
+</body>
+</html>
